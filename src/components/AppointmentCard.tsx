@@ -2,7 +2,7 @@ import { CalendarDays, Clock } from "lucide-react";
 
 const AppointmentCard = () => {
   return (
-    <section className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+    <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
       <div className="mb-5 flex items-center justify-between">
         <h2 className="flex items-center gap-2 text-base font-semibold text-blue-700">
           <CalendarDays size={20} />
@@ -13,7 +13,7 @@ const AppointmentCard = () => {
         </button>
       </div>
 
-      <div className="overflow-hidden rounded-lg border border-slate-200">
+      <div className="overflow-hidden rounded-xl border border-slate-200">
         <div className="grid grid-cols-[94px_1fr]">
           <div className="flex flex-col items-center justify-center border-r border-slate-200 bg-slate-50 py-5 text-[#101a44]">
             <span className="text-4xl font-bold leading-none">12</span>
@@ -39,7 +39,7 @@ const AppointmentCard = () => {
 
       <button
         type="button"
-        className="mt-4 h-11 w-full rounded-lg border border-slate-200 bg-slate-50 text-sm font-semibold text-blue-700 transition hover:bg-blue-50"
+        className="mt-4 h-11 w-full rounded-xl border border-slate-200 bg-slate-50 text-sm font-semibold text-blue-700 transition hover:bg-blue-50"
       >
         View Appointment Details
       </button>

@@ -26,7 +26,7 @@ const doctors = [
 
 const DoctorCard = () => {
   return (
-    <section className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+    <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
       <div className="mb-5 flex items-center justify-between">
         <h2 className="text-base font-semibold text-blue-700">Top Doctors</h2>
         <button type="button" className="text-sm font-semibold text-blue-600">

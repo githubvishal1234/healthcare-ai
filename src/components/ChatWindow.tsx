@@ -90,9 +90,9 @@ const shortcuts = [
 
 const ChatWindow = () => {
   return (
-    <section className="flex h-full min-h-0 min-w-0 flex-col overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm shadow-slate-200/70">
-      <div className="min-h-0 flex-1 overflow-y-auto px-4 py-3 md:px-5">
-        <div className="space-y-2.5">
+    <section className="flex h-full min-h-0 min-w-0 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm shadow-slate-200/70">
+      <div className="min-h-0 flex-1 overflow-y-auto px-5 py-5 md:px-6">
+        <div className="space-y-5">
           {messages.map((message, index) => {
             const isUser = message.role === "user";
             const showDepartments = index === messages.length - 1;
@@ -130,7 +130,7 @@ const ChatWindow = () => {
                   </div>
 
                   {showDepartments && (
-                    <div className="mt-2 grid w-full grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-4">
+                    <div className="mt-3 grid w-full grid-cols-1 gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
                       {departments.map(({ label, icon: Icon }) => (
                         <button
                           key={label}
@@ -150,7 +150,7 @@ const ChatWindow = () => {
         </div>
       </div>
 
-      <div className="shrink-0 border-t border-slate-100 px-4 pb-2.5 pt-2.5 md:px-5">
+      <div className="shrink-0 border-t border-slate-100 px-5 pb-3 pt-3 md:px-6">
         <div className="rounded-lg border border-slate-200 bg-white p-1.5 shadow-sm">
           <div className="flex items-center gap-2">
             <input
@@ -187,15 +187,15 @@ const ChatWindow = () => {
         </p>
       </div>
 
-      <div className="grid shrink-0 gap-3 border-t border-slate-100 bg-slate-50/70 p-3 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="grid shrink-0 gap-4 border-t border-slate-100 bg-slate-50/70 p-4 sm:grid-cols-2 xl:grid-cols-4">
         {shortcuts.map(({ label, description, icon: Icon, color, bg }) => (
           <button
             key={label}
             type="button"
-            className="grid min-h-[72px] grid-cols-[40px_1fr] items-center gap-3 rounded-lg bg-white px-3 text-left shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+            className="grid min-h-[84px] grid-cols-[44px_1fr] items-center gap-3 rounded-lg bg-white px-3.5 text-left shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
           >
-            <span className={`flex size-10 items-center justify-center rounded-lg ${bg} ${color}`}>
-              <Icon size={22} />
+            <span className={`flex size-11 items-center justify-center rounded-lg ${bg} ${color}`}>
+              <Icon size={23} />
             </span>
             <span>
               <span className="block text-sm font-semibold text-[#101a44]">
